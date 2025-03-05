@@ -1,3 +1,1 @@
-# chip8
-# chip8
-# chip8
+# Chip 8 emulator built in zig using SDL2
