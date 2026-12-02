@@ -80,7 +80,3 @@ Cowgod's Chip-8 Technical Reference.html   instruction set reference
 
 - [Cowgod's Chip-8 Technical Reference](http://devernay.free.fr/hacks/chip8/C8TECH10.HTM) (a copy is included in the repo)
 - ROM pack by Revival Studios, in `test-roms/`
-
-## License
-
-No license file is included yet. Note that the ROMs in `test-roms/` belong to their respective authors.
